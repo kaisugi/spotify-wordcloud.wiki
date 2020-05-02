@@ -13,9 +13,6 @@
 - セキュリティ
   - [flask-talisman](https://github.com/GoogleCloudPlatform/flask-talisman) による, CSP 等の HTTP ヘッダ関連のセキュリティ設定
   - [flask-seasurf](https://github.com/maxcountryman/flask-seasurf) による CSRF 対策
-
-## TODO
-
+    - POST メソッドには自動で CSRF トークンが挿入される
 - S3 への画像のアップロード
 - DB に画像のアップロード時刻と URL を保存し, 閲覧・削除できるようにする
-- CSRF トークンの挿入
