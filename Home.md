@@ -11,7 +11,7 @@
 - ワードクラウドの作成
   - https://github.com/amueller/word_cloud
 - セキュリティ
-  - [https://github.com/GoogleCloudPlatform/flask-talisman](flask-tailsman) による, CSP 等の HTTP ヘッダ関連のセキュリティ設定
+  - [flask-talisman](https://github.com/GoogleCloudPlatform/flask-talisman) による, CSP 等の HTTP ヘッダ関連のセキュリティ設定
   - [flask-seasurf](https://github.com/maxcountryman/flask-seasurf) による CSRF 対策
 
 ## TODO
