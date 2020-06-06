@@ -1,4 +1,4 @@
-- Classic Load Balancer は必要なので落とさないように！
+- ~Classic Load Balancer は必要なので落とさないように！~ 結局使っていない...
 - Application Load Balancer は証明書関連で必要なのでこれも落とさないように！
 - 本番環境で確認すべき事項
   - 全てのAPIがうまくいくか
